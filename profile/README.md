@@ -12,7 +12,7 @@ The project is at an early stage and the team is small.
 |---|---|---|
 | **DSP**, the community platform: wallet sign-in, profiles on IPFS, messaging, project pages | Running | [gyber.org](https://gyber.org). The source is not public yet |
 | **CyberSocium Foundation**, the research paper in English and Russian | Published, under revision | [cybersocium-foundation](https://github.com/GyberExperiments/cybersocium-foundation) |
-| **Canton primitives**, DAML contracts for OTC trading, escrow and settlement on Canton Network | Code with test scenarios, no external audit | [canton-primitives](https://github.com/GyberExperiments/canton-primitives) |
+| **Canton primitives**, DAML contracts for OTC trading, escrow and settlement | Written for DAML 2.9, has to be ported to run on Canton Network. Tested, no external audit | [canton-primitives](https://github.com/GyberExperiments/canton-primitives) |
 | **Governance contracts** for voting and member status | Written, not deployed to a public network | Not public yet |
 | **Gybernaty DUNA**, the planned nonprofit association | Not formed. Wyoming law requires at least 100 members | [About](https://gyber.org/about) |
 
@@ -31,7 +31,7 @@ Other ecosystem projects and their stages are listed on [gyber.org](https://gybe
 [cybersocium-foundation](https://github.com/GyberExperiments/cybersocium-foundation) and
 [canton-primitives](https://github.com/GyberExperiments/canton-primitives) are the two to look at first.
 
-Most of the others are experiments from 2023–2025: token demos, hackathon pages, Telegram mini-app templates and
+Most of the others are experiments from 2023 to 2025: token demos, hackathon pages, Telegram mini-app templates and
 prototypes. We keep them for history and do not maintain them.
 
 ## Who operates gyber.org
