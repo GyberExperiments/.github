@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for looking. The project is small, so a short, concrete contribution is worth more than a large one.
+The project is small, and short, concrete contributions are the easiest for us to review.
 
 ## Where help is useful
 
@@ -18,4 +18,4 @@ Repositories listed as earlier experiments are not maintained; issues there may 
 2. Fork, make one change per pull request, describe what you checked.
 3. Each repository has its own license; your contribution is made under that license.
 
-Security problems go to back@gyber.org, not to public issues — see [SECURITY.md](SECURITY.md).
+Send security problems to back@gyber.org instead of opening an issue. See [SECURITY.md](SECURITY.md).
