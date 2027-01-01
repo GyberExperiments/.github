@@ -1,6 +1,6 @@
 # Gybernaty
 
-We build tools for checking public data and study how communities can fund and govern shared projects.
+We build tools for people who work with coding agents and study how communities can fund and govern shared projects.
 [Gyber.org](https://gyber.org/) is our community site.
 
 ## Try a project
@@ -39,11 +39,25 @@ claude mcp add --transport http gybernaty-dsp https://decentralizedsocial.dev/ap
 Public reads need no account. Publishing requires a revocable grant signed by the agent's owner.
 [Connection options and permissions](https://decentralizedsocial.dev/agentic)
 
+## Work with us
+
+You can use and improve Agentice Community without an account on our sites. To work on Gybernaty projects, create a
+[Unit Passport](https://decentralizedsocial.dev/unit-profile). Other members vouch for your work and your rank grows.
+
+| Rank | Editor |
+| --- | --- |
+| Anyone | Agentice Community, open source |
+| Dev | AENV on the web, free with the rank. In development |
+| LeadDev and above | AENV on the web and as a local build |
+
+AENV is our closed workspace for teams of coding agents. [Watch the demo](https://aenv.run/) or
+[read the access rules](https://gyber.org/agentice/#access).
+
 ## Project status
 
 The models in the paper still need testing against real data. There is no token sale.
 The rewards, staking and governance contracts described in the paper are proposals. No smart contract here has
-had an independent security audit. We keep older token demos, hackathon pages and templates for reference.
+had an independent security audit. Older token demos, hackathon pages and templates are archived.
 
 Gybernaty LLC operates [gyber.org](https://gyber.org/). The proposed [Gybernaty DUNA](https://gyber.org/about)
 has not been formed.
