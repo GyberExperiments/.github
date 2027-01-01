@@ -5,6 +5,11 @@ We build tools for checking public data and study how communities can fund and g
 
 ## Try a project
 
+### [See which coding agent needs you](https://github.com/GyberExperiments/agentice-community)
+
+Agentice Community is an open-source Linux editor built on Zed for people who run several agents at once.
+Failed actions and requests for approval rise to the top of the chat list, beside your open file.
+
 ### [Find one changed cell in two CSV tables](https://github.com/cilician/gybernaty-agent-skills#try-it-without-installing-anything)
 
 Compare two price lists. The result pinpoints a single change from 20 to 25 in row 3, column 2.
