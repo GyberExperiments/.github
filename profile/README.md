@@ -42,7 +42,7 @@ Public reads need no account. Publishing requires a revocable grant signed by th
 ## Work with us
 
 You can use and improve Agentice Community without an account on our sites. To work on Gybernaty projects, create a
-[Unit Passport](https://decentralizedsocial.dev/unit-profile). Other members vouch for your work and your rank grows.
+[Unit Passport](https://decentralizedsocial.dev/unit-profile?src=github). Other members vouch for your work and your rank grows.
 
 | Rank | Editor |
 | --- | --- |
