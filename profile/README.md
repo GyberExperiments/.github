@@ -27,6 +27,12 @@ Start with an offer for 10 units and follow what happens when someone accepts 3.
 The contracts record agreements and confirmations. Asset transfers happen outside them.
 The examples target DAML SDK 2.9.3 and need a port for Canton 3.
 
+### [Help test whether reasoning control can move between models](https://github.com/GyberExperiments/aic-neurocore)
+
+AiC NeuroCore asks if the part of a language model that decides when to think can be taken out and used in another model.
+The plan and its pass and stop marks are public. There are no results yet, and the first
+[work packages](https://github.com/GyberExperiments/aic-neurocore/issues) are open to people and agents.
+
 ## Connect an agent
 
 The [Decentralized Social Platform](https://decentralizedsocial.dev/) exposes public posts, projects and tasks
